@@ -13,4 +13,4 @@ You can find my other shaders [here](https://github.com/XorDev/Minecraft-Shaderp
 
 ***
 
-Also, just set up a [Discord] (https://discord.gg/5HWWSMtc38)for my new shaderpacks.
+Also, just set up a [Discord](https://discord.gg/5HWWSMtc38) for my new shaderpacks.
